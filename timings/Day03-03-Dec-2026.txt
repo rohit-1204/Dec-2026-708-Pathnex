@@ -1,0 +1,318 @@
+WHAT I DID TODAY
+================
+
+1. LINUX LEARNING
+
+Today, I learned and practised the following Linux commands.
+
+1. HEAD COMMAND
+---------------
+PurposeThe head command displays the first 10 lines of a file by default.
+
+Examples:
+head file.txt
+head -n 5 file.txt
+
+Use:
+To check the first few lines of log files and configuration files.
+
+
+2. TAIL COMMAND
+---------------
+Purpose:
+The tail command displays the last 10 lines of a file by default.
+
+Examples:
+tail file.txt
+tail -n 20 file.txt
+tail -f app.log
+
+Use:
+To monitor application logs continuously.
+The -f option displays new log entries in real time.
+
+
+3. MKDIR COMMAND
+----------------
+Purpose:
+The mkdir command creates new directories.
+
+Examples:
+mkdir linux
+mkdir devops
+mkdir -p project/linux/notes
+
+Use:
+To create folders for projects, scripts and application files.
+
+
+4. FIND COMMAND
+---------------
+Purpose:
+The find command searches for files and directories.
+
+Examples:
+find . -name "file.txt"
+find . -name "*.log"
+find . -type f
+find . -type d
+find . -size +100M
+
+Use:
+To find files by name, type, size and location.
+
+
+5. CP COMMAND
+-------------
+Purpose:
+The cp command copies files and directories.
+
+Examples:
+cp file.txt backup.txt
+cp file.txt /tmp/
+cp -r project/ project-backup/
+
+Use:
+To create backups and copy application files.
+
+
+6. MV COMMAND
+-------------
+Purpose:
+The mv command moves or renames files and directories.
+
+Examples:
+mv old.txt new.txt
+mv file.txt /tmp/
+mv folder1 folder2
+
+Use:
+To rename files and move files between directories.
+
+
+7. HARD LINKS AND SOFT LINKS
+----------------------------
+Purpose:
+Linux provides two types of links to access files.
+
+Hard Link:
+A hard link points to the same inode as the original file.
+
+Command:
+ln original.txt hardlink.txt
+
+Check inode numbers:
+ls -i original.txt hardlink.txt
+
+Soft Link:
+A soft link stores the path of another file.
+
+Command:
+ln -s original.txt softlink.txt
+
+Check link:
+ls -l softlink.txt
+
+Difference:
+- Hard links share the same inode.
+- Soft links have different inode numbers.
+- Hard links can continue working if the original filename is deleted.
+- Soft links can become broken if the target file is deleted or moved.
+
+
+8. FILE PERMISSIONS
+-------------------
+Purpose:
+Linux file permissions control who can read, write and execute files.
+
+There are three types of permissions:
+
+r = Read  = 4
+w = Write = 2
+x = Execute = 1
+
+There are three user categories:
+
+u = Owner
+g = Group
+o = Others
+
+Numeric permission values:
+
+7 = Read + Write + Execute
+6 = Read + Write
+5 = Read + Execute
+4 = Read only
+3 = Write + Execute
+2 = Write only
+1 = Execute only
+0 = No permission
+
+Examples:
+chmod 755 script.sh
+chmod 644 file.txt
+chmod 600 secret.txt
+
+Use:
+To control access to files and directories.
+
+
+9. UMASK COMMAND
+----------------
+Purpose:
+The umask command controls the default permissions of newly created files
+and directories.
+
+Check current umask:
+
+umask
+
+Example:
+umask 022
+
+Default permissions:
+Files       = 666
+Directories = 777
+
+After applying umask 022:
+
+Files       = 644
+Directories = 755
+
+Use:
+To control default file and directory permissions.
+
+
+10. CHOWN COMMAND
+-----------------
+Purpose:
+The chown command changes file ownership.
+
+Examples:
+
+sudo chown rohit file.txt
+
+Changes the file owner to rohit.
+
+sudo chown rohit:developers file.txt
+
+Changes the owner and group.
+
+sudo chown -R rohit:developers /app
+
+Changes ownership recursively.
+
+Use:
+To manage file and directory ownership.
+
+
+11. CHMOD COMMAND
+-----------------
+Purpose:
+The chmod command changes file permissions.
+
+Examples:
+
+chmod 755 script.sh
+chmod 644 file.txt
+chmod +x script.sh
+
+Symbolic examples:
+
+chmod u+x script.sh
+chmod g-w file.txt
+chmod o+r file.txt
+
+Difference:
+chmod changes permissions.
+chown changes ownership.
+
+Use:
+To provide the required permissions to users and applications.
+
+
+12. CAT COMMAND
+---------------
+Purpose:
+The cat command displays or creates file content.
+
+Examples:
+
+cat file.txt
+
+Displays file content.
+
+cat file1.txt file2.txt
+
+Displays content from multiple files.
+
+cat > file.txt
+
+Creates a file and accepts new content.
+Press Ctrl+D to finish.
+
+cat >> file.txt
+
+Appends new content to an existing file.
+
+Important:
+>  = Overwrites existing content.
+>> = Appends content.
+
+
+13. PWD COMMAND
+---------------
+Purpose:
+The pwd command displays the current working directory.
+
+Example:
+
+pwd
+
+Output:
+/home/rohit/linux
+
+Use:
+To check the current directory location.
+
+
+14. CD COMMAND
+--------------
+Purpose:
+The cd command changes the current directory.
+
+Examples:
+
+cd /var/log
+cd ..
+cd ~
+cd -
+cd /home/rohit
+
+Use:
+To navigate between Linux directories.
+
+
+2. TODAY'S PRACTICE
+===================
+
+Linux command practice:
+Duration: 1 hour 30 minutes
+
+English learning:
+Duration: 1 hour
+
+Activities:
+- Practised Linux commands in the terminal.
+- Learned basic Linux file management.
+- Practised file permissions and ownership.
+- Learned hard links and soft links.
+- Practised English speaking.
+- Watched English movies to improve listening skills.
+
+
+3. TOMORROW'S TASKS
+===================
+
+TAR COMMAND
+

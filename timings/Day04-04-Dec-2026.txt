@@ -1,0 +1,230 @@
+WHAT I WILL LEARN TOMORROW
+===========================
+
+1. LINUX LEARNING
+
+Today, I will learn and practise the following Linux commands.
+
+
+1. TAR COMMAND
+--------------
+
+Purpose:
+The tar command is used to archive multiple files and directories into a single file. It can also compress and extract archives.
+
+Examples:
+
+tar -cvf backup.tar project/
+tar -xvf backup.tar
+tar -czvf backup.tar.gz project/
+tar -xzvf backup.tar.gz
+tar -tvf backup.tar
+
+Important options:
+
+-c = Create archive
+-x = Extract archive
+-v = Verbose output
+-f = Specify archive filename
+-z = Use gzip compression
+
+Use:
+To create backups, archive project files and transfer application files.
+
+
+2. GROUP MANAGEMENT
+--------------------
+
+Purpose:
+Linux groups are used to manage permissions and provide access to multiple users.
+
+Examples:
+
+groupadd developers
+groupdel developers
+groupmod -n devops developers
+groups rohit
+id rohit
+usermod -aG developers rohit
+gpasswd -d rohit developers
+cat /etc/group
+
+Important commands:
+
+groupadd = Creates a new group.
+groupdel = Deletes a group.
+groupmod = Modifies a group.
+groups = Displays user groups.
+id = Displays user and group IDs.
+usermod -aG = Adds a user to a supplementary group.
+gpasswd -d = Removes a user from a group.
+
+Important files:
+
+/etc/group = Stores group information.
+/etc/gshadow = Stores secure group information.
+
+Use:
+To manage team access and control permissions for shared application directories.
+
+
+3. SSHD CONFIGURATION
+----------------------
+
+Purpose:
+The sshd_config file contains configuration settings for the SSH server.
+
+SSH allows users to connect to remote Linux servers securely.
+
+Configuration file:
+
+/etc/ssh/sshd_config
+
+Examples:
+
+sudo nano /etc/ssh/sshd_config
+sudo sshd -t
+sudo systemctl status ssh
+sudo systemctl restart ssh
+
+Important SSH configurations:
+
+Port 22
+PermitRootLogin no
+PasswordAuthentication yes
+PubkeyAuthentication yes
+MaxAuthTries 3
+
+Explanation:
+
+Port = Defines the SSH port.
+PermitRootLogin = Controls root login through SSH.
+PasswordAuthentication = Enables or disables password authentication.
+PubkeyAuthentication = Enables public key authentication.
+MaxAuthTries = Limits authentication attempts.
+
+Use:
+To configure secure remote server access and manage SSH authentication.
+
+Important:
+Always validate SSH configuration using sudo sshd -t before restarting the service. Keep your existing SSH session open while testing changes.
+
+
+4. UPTIME COMMAND
+------------------
+
+Purpose:
+The uptime command displays how long a Linux system has been running.
+
+Examples:
+
+uptime
+uptime -p
+uptime -s
+
+Output explanation:
+
+Current time = System time.
+Uptime = How long the server has been running.
+Users = Number of logged-in users.
+Load average = System load for 1, 5 and 15 minutes.
+
+Use:
+To check server uptime, system availability and load averages.
+
+
+5. PS COMMAND
+--------------
+
+Purpose:
+The ps command displays information about currently running processes.
+
+Examples:
+
+ps
+ps aux
+ps -ef
+ps -u rohit
+ps aux | grep nginx
+ps -p 1234
+
+Important columns:
+
+PID = Process ID.
+USER = Process owner.
+%CPU = CPU usage.
+%MEM = Memory usage.
+STAT = Process state.
+COMMAND = Command used to start the process.
+
+Use:
+To monitor running processes, identify resource-intensive applications and troubleshoot server issues.
+
+
+6. KILL COMMAND
+----------------
+
+Purpose:
+The kill command sends signals to processes using their Process ID (PID).
+
+It is commonly used to stop or manage running processes.
+
+Examples:
+
+ps aux | grep nginx
+kill 1234
+kill -15 1234
+kill -9 1234
+kill -l
+pgrep nginx
+
+Important signals:
+
+SIGTERM (15) = Requests a process to stop gracefully.
+SIGKILL (9) = Forcefully terminates a process.
+SIGHUP (1) = Sends a hangup signal, often used to request a service to reload configuration.
+
+Use:
+To stop unresponsive applications, manage processes and troubleshoot server issues.
+
+Important:
+Always try kill -15 first. Use kill -9 only when a process does not stop normally.
+
+
+2. TOMORROW'S PRACTICE
+=======================
+
+Linux command practice:
+Duration: 1 hour 30 minutes
+
+English learning:
+Duration: 1 hour
+
+Activities:
+
+- Practise tar archive and extraction commands.
+- Create and manage Linux groups.
+- Understand SSH server configuration.
+- Check server uptime and load averages.
+- Monitor running processes using ps.
+- Practise stopping processes using kill.
+- Practise English speaking and listening.
+
+
+3. PRACTICAL DEVOPS TASK
+=========================
+
+Create a Linux user and group, configure directory access, create a backup and monitor a running process.
+
+Expected tasks:
+
+1. Create a group named developers.
+2. Create a user named rohit.
+3. Add rohit to the developers group.
+4. Create /app directory.
+5. Assign group ownership to developers.
+6. Set directory permissions to 775.
+7. Create a tar backup of /app.
+8. Check server uptime.
+9. Find running processes.
+10. Practise terminating a test process.

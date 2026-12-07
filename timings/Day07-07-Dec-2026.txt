@@ -1,0 +1,48 @@
+WHAT I DID TODAY
+================
+
+1. AWS LEARNING
+---------------
+
+1. AWS Services (200+)
+   AWS provides more than 200 cloud services for computing,
+   storage, networking, security, databases, AI, and more.
+
+2. AWS Landing Zone
+   A Landing Zone is a ready-to-use AWS environment that
+   helps organizations manage multiple AWS accounts securely.
+
+3. AWS Control Tower
+   AWS Control Tower helps create and manage a secure
+   multi-account AWS environment automatically.
+
+4. AWS SCP (Service Control Policy)
+   SCP controls which AWS services and actions are allowed
+   or denied across accounts in an AWS Organization.
+   It does not grant permissions by itself.
+
+5. Amazon EC2 (Elastic Compute Cloud)
+   EC2 provides virtual servers in the AWS cloud.
+   We can use them to run applications and services.
+
+6. AWS IAM (Identity and Access Management)
+   IAM manages users, groups, roles, and permissions.
+   It controls who can access AWS resources.
+
+
+TOMORROW'S TASKS
+================
+
+1. ENGLISH LEARNING
+-------------------
+- Practise English speaking.
+- Improve technical communication.
+- Learn new English vocabulary.
+
+2. AWS INTERVIEW PREPARATION
+-----------------------------
+- Revise important AWS services.
+- Prepare AWS interview questions and answers.
+- Practise scenario-based questions.
+- Attend a mock interview.
+- Review weak areas and improve technical knowledge.

@@ -1,0 +1,53 @@
+WHAT I DID TODAY
+================
+
+1. ENGLISH LEARNING
+-------------------
+- 1 hour of English speaking practice.
+- Watched English movies to improve listening skills.
+
+
+2. GIT LEARNING
+---------------
+- Learned basic Git commands.
+- Practised Git repository management.
+- Learned how to check Git status and commit changes.
+
+
+1. git --version
+2. git config --global user.name "Your Name"
+3. git config --global user.email "your@email.com"
+4. git init
+5. git clone <repository-url>
+6. git status
+7. git add .
+8. git commit -m "Initial commit"
+9. git log
+10. git diff
+11. git branch
+12. git checkout -b dev
+13. git switch main
+14. git merge dev
+15. git remote -v
+16. git push origin main
+17. git pull origin main
+18. git fetch
+19. git stash
+20. git stash pop
+21. git reset
+22. git restore <file-name>
+23. git rm <file-name>
+24. git show
+25. git help
+
+
+===================================================================
+TOMORROW'S TASKS
+===================================================================
+1. ENGLISH LEARNING
+-------------------
+- 1 hour of English speaking practice.
+- Watch English movies.
+
+
+

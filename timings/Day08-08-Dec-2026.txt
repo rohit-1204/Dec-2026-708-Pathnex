@@ -1,0 +1,20 @@
+## What I did today
+===========================
+
+1. AWS IAM Roles
+2. IAM JSON Policies and Documents
+3. Amazon VPC
+4. NAT Gateway
+5. Internet Gateway (IGW)
+6. Route Tables
+7. Amazon Route 53
+8. AWS CloudTrail
+9. Amazon CloudWatch
+10. Route 53 Hosted Zones
+
+## Tomorrow's Task
+===========================
+
+1. Revise today's AWS topics.
+2. Practise AWS interview questions.
+3. Continue learning AWS services.

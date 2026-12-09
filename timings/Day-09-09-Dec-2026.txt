@@ -1,0 +1,22 @@
+## What I did today
+===========================
+
+1. Amazon S3 (Simple Storage Service)
+2. AWS Auto Scaling
+3. AWS Lambda
+4. Elastic Load Balancing (ELB)
+5. AWS Shield
+6. AWS WAF
+7. Amazon GuardDuty
+8. Amazon Inspector
+9. AWS KMS
+10. RDBMS Basics
+11. Amazon DynamoDB
+
+## Tomorrow's Task
+===========================
+
+1. Revise today's AWS services.
+2. Practise AWS interview questions.
+3. Learn more AWS services.
+4. English speaking practice.

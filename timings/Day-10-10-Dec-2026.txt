@@ -1,0 +1,23 @@
+## What I did today
+
+===========================
+
+1. AWS Batch
+2. AWS Glue
+3. Amazon Elastic File System (EFS)
+4. AWS Elastic Beanstalk
+5. Amazon CloudFront
+6. AWS Snowball
+7. AWS CodePipeline
+8. AWS CodeBuild
+9. AWS CodeDeploy
+10. AWS X-Ray
+
+## Tomorrow's Task
+
+===========================
+
+1. Revise today's AWS services.
+2. Practise AWS interview questions.
+3. Learn more AWS services.
+4. English speaking practice.
